@@ -1,1 +1,1 @@
-Welcome to the QLivePlayer wiki!
+Welcome to the Revda wiki!
